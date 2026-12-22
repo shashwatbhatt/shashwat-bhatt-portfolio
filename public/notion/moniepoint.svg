@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062c2b"/><stop offset="1" stop-color="#087a68"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6ef0c1"/><stop offset="1" stop-color="#20c997"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#001a18" flood-opacity=".28"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1090" cy="30" r="310" fill="#25c89e" opacity=".12"/>
+<circle cx="1080" cy="650" r="260" fill="#b4ffe7" opacity=".07"/>
+<path d="M0 560 C240 490 330 680 600 620 S1000 480 1200 570 V675 H0Z" fill="#021f20" opacity=".22"/>
+<text x="78" y="88" fill="#a9ffe4" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" letter-spacing="4">MONIEPOINT</text>
+<rect x="78" y="130" width="270" height="44" rx="22" fill="#ffffff" opacity=".12"/>
+<text x="103" y="159" fill="#d9fff1" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="2">DIGITAL ONBOARDING</text>
+<text x="78" y="265" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700">Making account</text>
+<text x="78" y="330" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700">opening simpler.</text>
+<text x="78" y="444" fill="#80f5cf" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700">60%"��y��y� 86%</text>
+<text x="82" y="488" fill="#d6fff1" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="2">SELF-SERVICE CONVERSION</text>
+<g filter="url(#shadow)">
+  <rect x="735" y="105" width="365" height="465" rx="28" fill="#f8fffd"/>
+  <rect x="770" y="140" width="130" height="10" rx="5" fill="#d9e9e4"/>
+  <rect x="770" y="177" width="290" height="20" rx="8" fill="#163c38"/>
+  <text x="770" y="233" fill="#153d37" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">Your address</text>
+  <rect x="770" y="254" width="295" height="70" rx="12" fill="#eef8f4" stroke="#c8e9dc" stroke-width="2"/>
+  <circle cx="803" cy="288" r="13" fill="#18b982"/>
+  <path d="M803 278 C795 278 791 284 791 291 C791 300 803 311 803 311 C803 311 815 300 815 291 C815 284 811 278 803 278Z" fill="#18b982"/>
+  <circle cx="803" cy="290" r="4" fill="#ffffff"/>
+  <text x="830" y="284" fill="#214a43" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700">Search or select location</text>
+  <text x="830" y="307" fill="#6a827c" font-family="Arial,Helvetica,sans-serif" font-size="14">Choose an address on the map</text>
+  <rect x="770" y="350" width="295" height="2" fill="#e4efeb"/>
+  <text x="770" y="389" fill="#54716a" font-family="Arial,Helvetica,sans-serif" font-size="15">SUGGESTED ADDRESS</text>
+  <rect x="770" y="410" width="295" height="55" rx="10" fill="#effbf6"/>
+  <circle cx="800" cy="437" r="9" fill="#19bb84"/>
+  <text x="820" y="433" fill="#214a43" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">Address selected</text>
+  <text x="820" y="453" fill="#6a827c" font-family="Arial,Helvetica,sans-serif" font-size="13">Ready to continue</text>
+  <rect x="770" y="495" width="295" height="42" rx="11" fill="#13aa7c"/>
+  <text x="917" y="522" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Continue</text>
+</g>
+</svg>

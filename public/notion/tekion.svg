@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081a2c"/><stop offset="1" stop-color="#123d53"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5be3df"/><stop offset="1" stop-color="#18aeb4"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#00101b" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="1095" cy="80" r="310" fill="#1bbbc0" opacity=".10"/>
+<circle cx="650" cy="710" r="360" fill="#3c98b5" opacity=".08"/>
+<path d="M0 570 C250 490 380 660 640 615 S1000 515 1200 580 V675 H0Z" fill="#06131f" opacity=".32"/>
+<text x="78" y="88" fill="#b8f8f6" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" letter-spacing="5">TEKION</text>
+<rect x="78" y="130" width="360" height="44" rx="22" fill="#4cd7d2" opacity=".14"/>
+<text x="103" y="159" fill="#aaf3ee" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="2">AUTOMOTIVE RETAIL SOFTWARE</text>
+<text x="78" y="265" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700">A better way to</text>
+<text x="78" y="329" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700">build vehicle quotes.</text>
+<text x="78" y="448" fill="#5be3df" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="700">$5M</text>
+<text x="85" y="492" fill="#d7f5f4" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="2">ANNUAL COST SAVINGS</text>
+<g filter="url(#shadow)">
+  <rect x="730" y="102" width="390" height="470" rx="24" fill="#f8fcff"/>
+  <rect x="765" y="136" width="150" height="10" rx="5" fill="#d9e8ec"/>
+  <text x="765" y="190" fill="#18364a" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700">Vehicle quote</text>
+  <text x="765" y="218" fill="#6c8491" font-family="Arial,Helvetica,sans-serif" font-size="14">CUSTOMER ESTIMATE</text>
+  <rect x="765" y="242" width="320" height="112" rx="15" fill="#eaf6f7"/>
+  <path d="M800 313 L822 281 Q830 268 847 268 H968 Q982 268 993 281 L1015 313" fill="none" stroke="#189ca6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M790 315 H1030" stroke="#189ca6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="835" cy="322" r="17" fill="#193c50"/><circle cx="835" cy="322" r="7" fill="#d8e9ed"/>
+  <circle cx="986" cy="322" r="17" fill="#193c50"/><circle cx="986" cy="322" r="7" fill="#d8e9ed"/>
+  <text x="765" y="396" fill="#748a95" font-family="Arial,Helvetica,sans-serif" font-size="14">VEHICLE &amp; CUSTOMER DATA</text>
+  <rect x="765" y="414" width="320" height="2" fill="#e3edf0"/>
+  <text x="765" y="451" fill="#395568" font-family="Arial,Helvetica,sans-serif" font-size="17">Quote details</text>
+  <rect x="765" y="467" width="180" height="10" rx="5" fill="#e0eaee"/>
+  <rect x="765" y="489" width="245" height="10" rx="5" fill="#e0eaee"/>
+  <rect x="765" y="521" width="320" height="30" rx="8" fill="#dff6f5"/>
+  <text x="925" y="542" fill="#087f86" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" text-anchor="middle">QUOTE GENERATED</text>
+</g>
+</svg>
