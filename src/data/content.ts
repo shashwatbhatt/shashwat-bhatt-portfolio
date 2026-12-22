@@ -29,9 +29,30 @@ export const skills = [
   { title: 'Tools & domains', text: 'Mixpanel, Metabase, Jira, B2B SaaS, fintech and digital onboarding.' },
 ];
 
+export const education = { institution: 'L.D. College of Engineering', degree: 'Bachelor of Engineering · Computer Engineering', dates: 'June 2011 — May 2015', university: 'Gujarat Technological University' };
+
+export const servedUsers = ['Moniepoint', 'CRED', 'Swiggy', 'Google', 'Netflix', 'Spotify', 'Amazon', 'Microsoft'];
+
 export const projects = [
-  { name: 'Self-service onboarding', tag: 'Fintech · Moniepoint', summary: 'Redesigned onboarding journeys that increased account creation conversion from 60% to 86%.' },
-  { name: 'Vehicle cost sheets', tag: 'Automotive · Tekion', summary: 'Replaced a third-party quoting solution with a product that delivered $5M in annual savings.' },
-  { name: 'Creative marketplace', tag: 'SaaS · LottieFiles', summary: 'Led marketplace features and product work associated with 225% revenue growth.' },
-  { name: 'Clientjoy', tag: 'B2B SaaS · Co-founder', summary: 'Built CRM, invoicing and payments software for agencies and freelancers; later acquired by Synup.' },
+  { name: 'Digital onboarding', tag: 'Fintech · Moniepoint', image: '/notion/moniepoint.svg', summary: 'Led individual and business onboarding for millions of accounts. Customer and funnel research helped lift self-service account creation conversion from 60% to 86%.' },
+  { name: 'Cost sheets & quotes', tag: 'Automotive · Tekion', image: '/notion/tekion.svg', summary: 'Led a vehicle cost-sheet and quote-generation product that replaced a third-party vendor and delivered $5M in annual savings.' },
+  { name: 'Linkjoy', tag: 'B2B · SaaS', summary: 'Co-built a social bio link and audience retargeting platform for creators. Reached 210+ customers and generated $1.2M in sales in under a year.' },
+  { name: 'Robo-adviser', tag: 'Fintech · Aditya Birla Capital', summary: 'Helped build a personalized online financial planning adviser using 15 algorithms. It processed thousands of data points in about seven seconds and generated 2.4M leads.' },
+  { name: 'Iconscout marketplace', tag: 'Marketplace · SaaS · LottieFiles', image: '/notion/iconscout.svg', summary: 'Drove 225% revenue growth and a $1.2M+ ARR milestone directly attributable to product work; reduced churn by 50% and grew DAU/MAU by 300% year over year.' },
+  { name: 'Clientjoy', tag: 'B2B SaaS · Co-founder', image: '/notion/clientjoy.svg', summary: 'Co-founded and built CRM, invoicing and payments software for agencies and freelancers. Raised $1M, reached $410K revenue, and was acquired by Synup.' },
 ];
+
+export const recommendations = [
+  { name: 'Foong Wai', role: 'Product Manager, LottieFiles', quote: 'Shashwat stands out with his maturity, helpfulness, work ethic, intelligence, and humility. His technical capabilities coupled with a sharp business and marketing savviness gives him the killer combo to experiment, execute, and deliver repeatable product growth.' },
+  { name: 'Shashi Prakash', role: 'Product Manager, Aditya Birla Capital', quote: 'I was really impressed with the technical and management skills exhibited by Shashwat while working on a complex project. He always came prepared with potential solutions and has a customer-centric approach and good business acumen.' },
+  { name: 'Grace Kim', role: 'People & Culture Lead, LottieFiles', quote: 'He cared deeply about the growth of every team member as well as his personal growth. Every interaction with Shashwat was uplifting, professional, authentic, and smiley. I would strongly recommend him to a team that may benefit from his caring leadership style.' },
+  { name: 'Alyssa Amir', role: 'Product Lead, LottieFiles', quote: 'Shashwat is a true team player. He brings the best out of his teammates and drives exceptional results. I would confidently recommend him as a dedicated and knowledgeable Product person and an all-around great person.' },
+];
+
+export const press = [
+  { outlet: 'Startup News', title: 'Synup takes over Gujarat’s cloud platform Clientjoy', url: 'https://startupnews.fyi/2024/01/19/social-media-marketing-solutions-provider-synup-takes-over-gujarats-cloud-platform-clientjoy-2/' },
+  { outlet: 'Entrepreneur India', title: 'Clientjoy raises $800,000 in funding', url: 'https://www.entrepreneur.com/en-in/finance/funding-alert-saas-platform-clientjoy-raises-800000-in/359271' },
+  { outlet: 'YourStory', title: 'SaaS startup Clientjoy raises funding', url: 'https://yourstory.com/2020/11/funding-alert-saas-startup-clientjoy-gvfl' },
+];
+
+export const story = { outsideWork: 'On weekends I learn about maths, philosophy and psychology. Generalist, centrist and rational optimist probably describe me best. I also enjoy long walks by the sea and hiking in the mountains.', writingUrl: 'https://app.notion.com/p/d294664cf3d24a09bd2e3923efcbb360', newsletterUrl: 'https://chilipepper.io/form/extrahot-yellowgreen-pimento-c766ec3f-5bb5-499d-83a6-9115933ef26c' };
