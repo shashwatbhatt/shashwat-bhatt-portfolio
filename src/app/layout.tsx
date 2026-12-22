@@ -3,9 +3,11 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://shashwatbhatt.in'),
+  icons: { icon: '/favicon.svg', shortcut: '/favicon.svg' },
   title: 'Shashwat Bhatt — Product Manager',
   description: 'Product Manager building thoughtful products across fintech, SaaS and technology.',
-  openGraph: { title: 'Shashwat Bhatt — Product Manager', description: 'Product Manager building thoughtful products across fintech, SaaS and technology.', url: 'https://shashwatbhatt.in', siteName: 'Shashwat Bhatt', type: 'website' },
+  openGraph: { title: 'Shashwat Bhatt — Product Manager', description: 'Product Manager building thoughtful products across fintech, SaaS and technology.', url: 'https://shashwatbhatt.in', siteName: 'Shashwat Bhatt', type: 'website', images: [{ url: '/opengraph-image.png', width: 1200, height: 630, alt: 'Shashwat Bhatt — Product Manager across fintech, SaaS and technology' }] },
+  twitter: { card: 'summary_large_image', title: 'Shashwat Bhatt — Product Manager', description: 'Product Manager building thoughtful products across fintech, SaaS and technology.', images: ['/opengraph-image.png'] },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
