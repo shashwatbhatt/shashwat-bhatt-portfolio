@@ -34,13 +34,13 @@ export const education = { institution: 'L.D. College of Engineering', degree: '
 export const servedUsers = ['Moniepoint', 'CRED', 'Swiggy', 'Google', 'Netflix', 'Spotify', 'Amazon', 'Microsoft'];
 
 export const projects = [
-  { name: 'Rise Relay', tag: 'Personal · Flutter · Consumer app', summary: 'A playful alarm app that turns one wake-up time into a configurable relay of reminders. Built around the small, familiar frustration of setting several alarms by hand just to get up once.' },
-  { name: 'Digital onboarding', tag: 'Fintech · Moniepoint', image: '/notion/moniepoint.svg', summary: 'Led individual and business onboarding for millions of accounts. Customer and funnel research helped lift self-service account creation conversion from 60% to 86%.' },
-  { name: 'Cost sheets & quotes', tag: 'Automotive · Tekion', image: '/notion/tekion.svg', summary: 'Led a vehicle cost-sheet and quote-generation product that replaced a third-party vendor and delivered $5M in annual savings.' },
-  { name: 'Linkjoy', tag: 'B2B · SaaS', summary: 'Co-built a social bio link and audience retargeting platform for creators. Reached 210+ customers and generated $1.2M in sales in under a year.' },
-  { name: 'Robo-adviser', tag: 'Fintech · Aditya Birla Capital', summary: 'Helped build a personalized online financial planning adviser using 15 algorithms. It processed thousands of data points in about seven seconds and generated 2.4M leads.' },
-  { name: 'Iconscout marketplace', tag: 'Marketplace · SaaS · LottieFiles', image: '/notion/iconscout.svg', summary: 'Drove 225% revenue growth and a $1.2M+ ARR milestone directly attributable to product work; reduced churn by 50% and grew DAU/MAU by 300% year over year.' },
-  { name: 'Clientjoy', tag: 'B2B SaaS · Co-founder', image: '/notion/clientjoy.svg', summary: 'Co-founded and built CRM, invoicing and payments software for agencies and freelancers. Raised $1M, reached $410K revenue, and was acquired by Synup.' },
+  { name: 'Rise Relay', group: 'personal', tag: 'Personal · Flutter · Consumer app', summary: 'A playful alarm app that turns one wake-up time into a configurable relay of reminders. Built around the small, familiar frustration of setting several alarms by hand just to get up once.' },
+  { name: 'Digital onboarding', group: 'company', tag: 'Fintech · Moniepoint', image: '/notion/moniepoint.svg', summary: 'Led individual and business onboarding for millions of accounts. Customer and funnel research helped lift self-service account creation conversion from 60% to 86%.' },
+  { name: 'Cost sheets & quotes', group: 'company', tag: 'Automotive · Tekion', image: '/notion/tekion.svg', summary: 'Led a vehicle cost-sheet and quote-generation product that replaced a third-party vendor and delivered $5M in annual savings.' },
+  { name: 'Linkjoy', group: 'company', tag: 'B2B · SaaS', summary: 'Co-built a social bio link and audience retargeting platform for creators. Reached 210+ customers and generated $1.2M in sales in under a year.' },
+  { name: 'Robo-adviser', group: 'company', tag: 'Fintech · Aditya Birla Capital', summary: 'Helped build a personalized online financial planning adviser using 15 algorithms. It processed thousands of data points in about seven seconds and generated 2.4M leads.' },
+  { name: 'Iconscout marketplace', group: 'company', tag: 'Marketplace · SaaS · LottieFiles', image: '/notion/iconscout.svg', summary: 'Drove 225% revenue growth and a $1.2M+ ARR milestone directly attributable to product work; reduced churn by 50% and grew DAU/MAU by 300% year over year.' },
+  { name: 'Clientjoy', group: 'company', tag: 'B2B SaaS · Co-founder', image: '/notion/clientjoy.svg', summary: 'Co-founded and built CRM, invoicing and payments software for agencies and freelancers. Raised $1M, reached $410K revenue, and was acquired by Synup.' },
 ];
 
 export const recommendations = [
