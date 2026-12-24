@@ -34,6 +34,7 @@ export const education = { institution: 'L.D. College of Engineering', degree: '
 export const servedUsers = ['Moniepoint', 'CRED', 'Swiggy', 'Google', 'Netflix', 'Spotify', 'Amazon', 'Microsoft'];
 
 export const projects = [
+  { name: 'Rise Relay', tag: 'Personal · Flutter · Consumer app', summary: 'A playful alarm app that turns one wake-up time into a configurable relay of reminders. Built around the small, familiar frustration of setting several alarms by hand just to get up once.' },
   { name: 'Digital onboarding', tag: 'Fintech · Moniepoint', image: '/notion/moniepoint.svg', summary: 'Led individual and business onboarding for millions of accounts. Customer and funnel research helped lift self-service account creation conversion from 60% to 86%.' },
   { name: 'Cost sheets & quotes', tag: 'Automotive · Tekion', image: '/notion/tekion.svg', summary: 'Led a vehicle cost-sheet and quote-generation product that replaced a third-party vendor and delivered $5M in annual savings.' },
   { name: 'Linkjoy', tag: 'B2B · SaaS', summary: 'Co-built a social bio link and audience retargeting platform for creators. Reached 210+ customers and generated $1.2M in sales in under a year.' },
