@@ -32,13 +32,15 @@ export default async function ProjectStoryPage({ params }: PageProps) {
     <header className="topbar"><a className="brand" href="/">SB<span>.</span></a><nav><a href="/#about">About</a><a href="/projects" aria-current="page">Projects</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></nav><a className="nav-cta" href="/#contact">Let’s talk <ArrowUpRight size={15}/></a></header>
     <article className="case-page wrap">
       <a className="text-link back-link" href="/projects"><ArrowLeft size={15}/> All projects</a>
-      <div className="case-hero">
-        <div className="section-label">{project.category} · {project.company}</div>
-        <h1>{project.name}<span className="accent">.</span></h1>
-        <p className="case-deck">{project.intro}</p>
-        <p className="case-intro"><strong>Role:</strong> {project.role}</p>
+      <div className={projectCard?.image ? 'case-hero case-hero-with-artwork' : 'case-hero'}>
+        <div className="case-heading">
+          <div className="section-label">{project.category} · {project.company}</div>
+          <h1>{project.name}<span className="accent">.</span></h1>
+          <p className="case-deck">{project.intro}</p>
+          <p className="case-intro"><strong>Role:</strong> {project.role}</p>
+        </div>
+        {projectCard?.image && <figure className="case-artwork"><Image src={projectCard.image} alt={`${project.name} project visual`} width={1600} height={1000} priority /></figure>}
       </div>
-      {projectCard?.image && <figure className="case-artwork"><Image src={projectCard.image} alt={`${project.name} project visual`} width={1600} height={1000} priority /></figure>}
       {'overview' in project && project.overview && <section className="case-story">
         <div><div className="section-label">THE PRODUCT</div><h2>The product and my role.</h2></div>
         <div><p>{project.overview}</p></div>
