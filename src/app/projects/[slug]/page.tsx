@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import Image from 'next/image';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
-import { projectStories } from '@/data/content';
+import { projectStories, projects } from '@/data/content';
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -25,6 +26,7 @@ export default async function ProjectStoryPage({ params }: PageProps) {
   const { slug } = await params;
   const project = projectStories.find((item) => item.slug === slug);
   if (!project) notFound();
+  const projectCard = projects.find((item) => item.slug === project.slug);
 
   return <main id="top">
     <header className="topbar"><a className="brand" href="/">SB<span>.</span></a><nav><a href="/#about">About</a><a href="/projects" aria-current="page">Projects</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></nav><a className="nav-cta" href="/#contact">Let’s talk <ArrowUpRight size={15}/></a></header>
@@ -36,6 +38,11 @@ export default async function ProjectStoryPage({ params }: PageProps) {
         <p className="case-deck">{project.intro}</p>
         <p className="case-intro"><strong>Role:</strong> {project.role}</p>
       </div>
+      {projectCard?.image && <figure className="case-artwork"><Image src={projectCard.image} alt={`${project.name} project visual`} width={1600} height={1000} priority /></figure>}
+      {'overview' in project && project.overview && <section className="case-story">
+        <div><div className="section-label">THE PRODUCT</div><h2>The product and my role.</h2></div>
+        <div><p>{project.overview}</p></div>
+      </section>}
       <section className="case-story">
         <div><div className="section-label">THE OPPORTUNITY</div><h2>Start with the customer problem.</h2></div>
         <div><p>{project.challenge}</p></div>
