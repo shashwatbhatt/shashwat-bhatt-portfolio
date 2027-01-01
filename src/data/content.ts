@@ -74,10 +74,11 @@ export const projectStories = [
   },
   {
     slug: 'iconscout-marketplace', name: 'Iconscout marketplace', company: 'LottieFiles', role: 'Product Manager', category: 'Marketplace · SaaS',
-    intro: 'Growing a creative asset marketplace used by designers and engineers.',
-    challenge: 'The marketplace needed product improvements that supported revenue growth and healthier engagement.',
-    work: ['Led feature development for a creative assets marketplace.', 'Defined requirements and led a cross-functional team of nine.'],
-    outcomes: ['225% revenue growth through product work and a $1.2M+ ARR milestone.', 'Reduced churn by 50% and grew DAU/MAU by 300% year over year.'],
+    intro: 'Growing a creative asset marketplace for designers and engineers.',
+    overview: 'Iconscout brings creative assets together for designers and engineers. At LottieFiles, I led feature development for the marketplace and worked with a cross-functional team of nine.',
+    challenge: 'The product work was tied to marketplace health: growing revenue while improving engagement and retention.',
+    work: ['Led feature development for the creative assets marketplace.', 'Defined requirements and guided a cross-functional team of nine through delivery.'],
+    outcomes: ['Revenue grew 225%, with product work directly attributable to a $1.2M+ ARR milestone.', 'Reduced churn by 50% and grew DAU/MAU by 300% year over year.'],
   },
   {
     slug: 'clientjoy', name: 'Clientjoy', company: 'Clientjoy', role: 'Co-founder & Head of Product', category: 'B2B SaaS · Startup',
