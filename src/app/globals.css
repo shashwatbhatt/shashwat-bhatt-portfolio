@@ -23,3 +23,13 @@
 @media(max-width:760px){.case-hero-with-artwork{display:block}.case-hero-with-artwork .case-artwork{margin:26px 0 0}}
 
 @media(max-width:760px){.case-hero-with-artwork{padding-bottom:38px}.case-hero-with-artwork .case-heading h1{font-size:clamp(48px,7vw,76px)}.case-hero-with-artwork .case-artwork{aspect-ratio:16/9;max-height:270px;margin:18px 0 0;border-radius:3px}}
+
+/* Tighter project-story flow */
+.case-hero-with-artwork{padding-bottom:38px;gap:clamp(24px,4vw,50px)}
+.case-story{gap:clamp(28px,4vw,54px);padding:46px 0}
+.case-page>.case-story:first-of-type{padding-top:38px}
+.case-story h2{max-width:360px}
+.case-story p,.case-story li{line-height:1.75}
+.case-story-alt{padding-top:46px;padding-bottom:46px}
+.case-end{padding-top:28px}
+@media(max-width:760px){.case-hero-with-artwork{padding-bottom:32px}.case-story,.case-story-alt{padding:34px 0}.case-page>.case-story:first-of-type{padding-top:32px}.case-story h2{max-width:none}}
