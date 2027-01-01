@@ -21,3 +21,5 @@
 
 .case-hero-with-artwork{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);align-items:center;gap:clamp(28px,5vw,64px);max-width:none}.case-heading{max-width:800px}.case-hero-with-artwork .case-artwork{margin:0}
 @media(max-width:760px){.case-hero-with-artwork{display:block}.case-hero-with-artwork .case-artwork{margin:26px 0 0}}
+
+@media(max-width:760px){.case-hero-with-artwork{padding-bottom:38px}.case-hero-with-artwork .case-heading h1{font-size:clamp(48px,7vw,76px)}.case-hero-with-artwork .case-artwork{aspect-ratio:16/9;max-height:270px;margin:18px 0 0;border-radius:3px}}
