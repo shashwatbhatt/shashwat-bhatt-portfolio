@@ -13,14 +13,12 @@ export default function ProjectsPage() {
   const companyProjects = projects.filter((project) => project.group === 'company');
   const renderProject = (project: (typeof projects)[number], index: number) => {
     const card = <article className={`project-card card-${(index % 6) + 1}`}>
-      <div className="card-top"><span>{String(index + 1).padStart(2, '0')}</span>{project.name === 'Rise Relay' && <ArrowUpRight size={18}/>}</div>
+      <div className="card-top"><span>{String(index + 1).padStart(2, '0')}</span><ArrowUpRight size={18}/></div>
       <div className="project-art" aria-hidden="true">{project.image ? <img src={project.image} alt=""/> : <><div className="art-orbit orbit-one"/><div className="art-orbit orbit-two"/><span>{project.name.split(' ').map((word) => word[0]).join('').slice(0, 3)}</span></>}</div>
       <div className="project-info"><div className="project-tag">{project.tag}</div><h2>{project.name}</h2><p>{project.summary}</p></div>
     </article>;
 
-    return project.name === 'Rise Relay'
-      ? <a className="project-card-link" href="/projects/rise-relay" key={project.name} aria-label="Read the Rise Relay project story">{card}</a>
-      : <div key={project.name}>{card}</div>;
+    return <a className="project-card-link" href={`/projects/${project.slug}`} key={project.name} aria-label={`Read the ${project.name} project story`}>{card}</a>;
   };
 
   return <main id="top">
