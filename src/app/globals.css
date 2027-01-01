@@ -14,3 +14,7 @@
 .project-group+.project-group{margin-top:74px}.project-group-heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:24px}.project-group-heading .section-label{margin:0 0 12px}.project-group-heading h2{font:600 clamp(25px,3.4vw,38px)/1.12 var(--display);letter-spacing:-.05em;margin:0}.project-group-heading>p{max-width:330px;color:#747970;font-size:12px;margin:0 0 3px}.personal-project-grid{grid-template-columns:1fr}.personal-project-grid .project-card{min-height:320px}
 @media(max-width:760px){.project-group-heading{align-items:flex-start;flex-direction:column;gap:9px}.project-group+.project-group{margin-top:54px}}
 .case-source{margin-top:18px}.project-card-link .card-top svg{transition:transform .2s ease}.project-card-link:hover .card-top svg{transform:translate(2px,-2px)}
+
+.case-artwork{margin:0 0 72px;aspect-ratio:8/5;overflow:hidden;background:#eeefe8;border:1px solid var(--line)}
+.case-artwork img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.case-artwork{margin-bottom:52px}}
