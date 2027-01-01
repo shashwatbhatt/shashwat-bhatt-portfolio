@@ -18,3 +18,6 @@
 .case-artwork{margin:0 0 72px;aspect-ratio:8/5;overflow:hidden;background:#eeefe8;border:1px solid var(--line)}
 .case-artwork img{display:block;width:100%;height:100%;object-fit:cover}
 @media(max-width:760px){.case-artwork{margin-bottom:52px}}
+
+.case-hero-with-artwork{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.9fr);align-items:center;gap:clamp(28px,5vw,64px);max-width:none}.case-heading{max-width:800px}.case-hero-with-artwork .case-artwork{margin:0}
+@media(max-width:760px){.case-hero-with-artwork{display:block}.case-hero-with-artwork .case-artwork{margin:26px 0 0}}
