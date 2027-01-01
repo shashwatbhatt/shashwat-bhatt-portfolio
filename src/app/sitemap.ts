@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { projectStories } from '@/data/content';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -20,5 +21,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.7,
     },
+    ...projectStories.map((project) => ({
+      url: `https://shashwatbhatt.in/projects/${project.slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.65,
+    })),
   ];
 }
