@@ -33,3 +33,12 @@
 .case-story-alt{padding-top:46px;padding-bottom:46px}
 .case-end{padding-top:28px}
 @media(max-width:760px){.case-hero-with-artwork{padding-bottom:32px}.case-story,.case-story-alt{padding:34px 0}.case-page>.case-story:first-of-type{padding-top:32px}.case-story h2{max-width:none}}
+
+/* Homepage spacing and readability pass */
+.hero{padding-top:84px;padding-bottom:54px;min-height:0}.hero-kicker{margin:28px 0 12px}.hero-copy{font-size:16px;line-height:1.65}.hero-meta{margin-top:34px}.hero-stamp{bottom:54px}
+.impact-grid{padding:26px 0}.impact-value{font-size:32px}.impact-item p{font-size:13px;line-height:1.5}.impact-item>span{font-size:11px}
+.section{padding-top:84px;padding-bottom:84px}.section-label{font-size:11px;margin-bottom:24px}.about-grid{gap:64px}.about-grid p{font-size:16px;line-height:1.7}.about-grid .lead{font-size:21px}
+.projects-section{padding:76px 0}.section-heading{margin-bottom:32px}.section-heading>p{font-size:15px;line-height:1.6}.project-grid{gap:16px}.project-card{min-height:320px}.project-info p{font-size:14px;line-height:1.55}.project-tag{font-size:10px}
+.job{padding:20px 0}.job-heading span,.job time{font-size:13px}.job ul{font-size:14px;line-height:1.65}.skills-section{padding:66px 0 72px}.skills-grid p{font-size:14px;line-height:1.65}
+.contact-section{padding-top:78px;padding-bottom:72px}.contact-content>p:not(.contact-overline){font-size:15px;line-height:1.65}.contact-aside a{font-size:13px}
+@media(max-width:760px){.hero{padding-top:58px;padding-bottom:42px;min-height:0}.hero-kicker{margin-top:24px}.hero-copy{max-width:100%;font-size:15px}.hero-meta{margin-top:28px}.hero-stamp{bottom:30px}.impact-grid{padding:22px 0;gap:18px 10px}.impact-item{padding:0 12px}.impact-value{font-size:27px}.impact-item p{font-size:12px}.impact-item>span{font-size:10px}.section{padding-top:62px;padding-bottom:62px}.about-grid{gap:18px}.about-grid p{font-size:15px}.about-grid .lead{font-size:19px}.projects-section{padding:58px 0}.project-grid{gap:10px}.project-card{min-height:290px;padding:17px}.project-info p{font-size:13px}.job ul{font-size:13px}.skills-section{padding:54px 0 60px}.contact-section{padding-top:60px;padding-bottom:58px}.contact-content{padding-left:0}.contact-aside{position:static;margin:28px 0 0}}
